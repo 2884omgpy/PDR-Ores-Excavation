@@ -1,0 +1,20 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 64.0,
+  "amountMultiplierMin": 1.0,
+  "biomeWhitelist": "pasterdream:dyedream_world_biome",
+  "finite": "never",
+  "icon":
+  {
+    "count": 1,
+    "id": "pasterdream:dyedream_quartz"
+  },
+  "name": "{\"translate\":\"item.pasterdream.dyedream_quartz\"}",
+  "placement":
+  {
+    "salt": 1,
+    "separation": 8,
+    "spacing": 64
+  },
+  "priority": 0
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "item": "pasterdream:congeal_wind_iron_block"
+    },
+    "B": {
+      "item": "pasterdream:congeal_wind_iron_ingot"
+    },
+    "C": {
+      "item": "createoreexcavation:diamond_drill"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "BCB",
+    " BB"
+  ],
+  "result": {
+    "id": "pdr_ore_excavation:congeal_wind_iron_drill"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pdr_ore_excavation:item/shadow_alloy_drill"
+  }
+}

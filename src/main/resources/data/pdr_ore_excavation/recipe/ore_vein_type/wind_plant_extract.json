@@ -1,0 +1,20 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 2.0,
+  "amountMultiplierMin": 1.0,
+  "biomeWhitelist": "pasterdream:wind_journey_world_biome",
+  "finite": "never",
+  "icon":
+  {
+    "count": 1,
+    "id": "pasterdream:glass_jar_of_wind_plant_extract"
+  },
+  "name": "{\"translate\":\"fluid.pasterdream.wind_plant_extract\"}",
+  "placement":
+  {
+    "salt": 2147483647,
+    "separation": 4,
+    "spacing": 16
+  },
+  "priority": 0
+}

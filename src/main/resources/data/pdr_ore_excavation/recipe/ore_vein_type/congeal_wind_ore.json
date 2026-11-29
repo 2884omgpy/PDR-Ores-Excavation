@@ -1,0 +1,20 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 64.0,
+  "amountMultiplierMin": 1.0,
+  "biomeWhitelist": "pasterdream:wind_journey_world_biome",
+  "finite": "never",
+  "icon":
+  {
+    "count": 1,
+    "id": "pasterdream:congeal_wind"
+  },
+  "name": "{\"translate\":\"item.pasterdream.congeal_wind\"}",
+  "placement":
+  {
+    "salt": 1,
+    "separation": 4,
+    "spacing": 16
+  },
+  "priority": 0
+}

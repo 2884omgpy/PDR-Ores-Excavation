@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "item": "pasterdream:dyedream_alloy_block"
+    },
+    "B": {
+      "item": "pasterdream:dyedream_alloy_ingot"
+    },
+    "C": {
+      "item": "createoreexcavation:netherite_drill"
+    }
+  },
+  "pattern": [
+    "AB ",
+    "BCB",
+    " BB"
+  ],
+  "result": {
+    "id": "pdr_ore_excavation:dyedream_alloy_drill"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,20 @@
+{
+  "type": "createoreexcavation:vein",
+  "amountMultiplierMax": 16.0,
+  "amountMultiplierMin": 16.0,
+  "biomeWhitelist": "pasterdream:lamp_shadow_world_biome",
+  "finite": "default",
+  "icon":
+  {
+    "count": 1,
+    "id": "pasterdream:shadow_liquid_bucket"
+  },
+  "name": "{\"translate\":\"fluid.pasterdream.shadow_liquid\"}",
+  "placement":
+  {
+    "salt": 2147483647,
+    "separation": 2,
+    "spacing": 4
+  },
+  "priority": 0
+}
